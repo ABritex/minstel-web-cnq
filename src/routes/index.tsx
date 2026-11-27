@@ -1,7 +1,7 @@
 import { createFileRoute, useNavigate } from '@tanstack/react-router'
 import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { useEffect, useMemo, useState } from 'react'
-import { Clock3, ExternalLink, Home, Library, LogOut, Music2, Search } from 'lucide-react'
+import { Clock3, ExternalLink, Home, LogOut, Music2, Search } from 'lucide-react'
 import type { Song } from '@/data/types'
 import { getCurrentUser } from '@/lib/auth'
 import { getSongs } from '@/data/songs'
@@ -135,15 +135,11 @@ function App() {
                         </div>
                     </div>
                 </div>
-                <div className="bg-[#121212] rounded-lg p-3 space-y-1">
+                <div className="bg-[#121212] rounded-lg p-3">
                     <button className="w-full flex items-center gap-4 px-3 py-3 rounded-md text-white bg-[#1a1a1a] font-semibold">
                         <Home className="h-5 w-5" />
                         Home
                     </button>
-                    <div className="w-full flex items-center gap-4 px-3 py-3 rounded-md text-[#b3b3b3]">
-                        <Library className="h-5 w-5" />
-                        Shared Songs
-                    </div>
                 </div>
                 <div className="bg-[#121212] rounded-lg p-4 flex-1 flex flex-col justify-between min-h-0">
                     <div>
